@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `withicons-valentine` |
-| Icons | 1,000 |
+| Icons | 1,200 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Evergrow](https://github.com/withevergrow/withicons) |
 | License | [MIT](https://github.com/withevergrow/withicons/blob/main/LICENSE) (`MIT`) |

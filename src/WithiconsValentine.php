@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsValentine: string
 {
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:a-arrow-down */
+    case AArrowDown = 'withicons-valentine:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:a-arrow-up */
+    case AArrowUp = 'withicons-valentine:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:a-large-small */
     case ALargeSmall = 'withicons-valentine:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:abacus */
+    case Abacus = 'withicons-valentine:abacus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:accessibility */
     case Accessibility = 'withicons-valentine:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:alarm-clock-off */
     case AlarmClockOff = 'withicons-valentine:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-valentine:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:alert-circle */
     case AlertCircle = 'withicons-valentine:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:angry */
     case Angry = 'withicons-valentine:angry';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ant */
+    case Ant = 'withicons-valentine:ant';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:aperture */
     case Aperture = 'withicons-valentine:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:armchair */
     case Armchair = 'withicons-valentine:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-big-down */
+    case ArrowBigDown = 'withicons-valentine:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-big-left */
+    case ArrowBigLeft = 'withicons-valentine:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-big-right */
+    case ArrowBigRight = 'withicons-valentine:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-big-up */
     case ArrowBigUp = 'withicons-valentine:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-valentine:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-down-up */
+    case ArrowDownUp = 'withicons-valentine:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-left */
     case ArrowLeft = 'withicons-valentine:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-right */
     case ArrowRight = 'withicons-valentine:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-right-left */
+    case ArrowRightLeft = 'withicons-valentine:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-valentine:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-valentine:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:avocado */
+    case Avocado = 'withicons-valentine:avocado';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:award */
     case Award = 'withicons-valentine:award';
 
@@ -298,14 +331,26 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-valentine:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-help */
+    case BadgeHelp = 'withicons-valentine:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-info */
     case BadgeInfo = 'withicons-valentine:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-minus */
+    case BadgeMinus = 'withicons-valentine:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-percent */
     case BadgePercent = 'withicons-valentine:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-plus */
+    case BadgePlus = 'withicons-valentine:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:badge-x */
     case BadgeX = 'withicons-valentine:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:baggage-claim */
+    case BaggageClaim = 'withicons-valentine:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:baguette */
     case Baguette = 'withicons-valentine:baguette';
@@ -327,6 +372,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:banknote */
     case Banknote = 'withicons-valentine:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-valentine:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:barcode */
     case Barcode = 'withicons-valentine:barcode';
@@ -363,6 +411,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bed */
     case Bed = 'withicons-valentine:bed';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bed-double */
+    case BedDouble = 'withicons-valentine:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bed-single */
+    case BedSingle = 'withicons-valentine:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bee */
     case Bee = 'withicons-valentine:bee';
@@ -412,11 +466,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:black-cat */
     case BlackCat = 'withicons-valentine:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:blinds */
+    case Blinds = 'withicons-valentine:blinds';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:blocks */
     case Blocks = 'withicons-valentine:blocks';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bluetooth */
     case Bluetooth = 'withicons-valentine:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bluetooth-connected */
+    case BluetoothConnected = 'withicons-valentine:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bluetooth-off */
     case BluetoothOff = 'withicons-valentine:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:book */
     case Book = 'withicons-valentine:book';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:book-heart */
+    case BookHeart = 'withicons-valentine:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:book-marked */
     case BookMarked = 'withicons-valentine:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:boxes */
     case Boxes = 'withicons-valentine:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:boxing-glove */
+    case BoxingGlove = 'withicons-valentine:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:braces */
     case Braces = 'withicons-valentine:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:briefcase-medical */
     case BriefcaseMedical = 'withicons-valentine:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:bring-to-front */
+    case BringToFront = 'withicons-valentine:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:broom */
     case Broom = 'withicons-valentine:broom';
@@ -517,11 +586,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cable */
     case Cable = 'withicons-valentine:cable';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cable-car */
+    case CableCar = 'withicons-valentine:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cactus */
     case Cactus = 'withicons-valentine:cactus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cake */
     case Cake = 'withicons-valentine:cake';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cake-slice */
+    case CakeSlice = 'withicons-valentine:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calculator */
     case Calculator = 'withicons-valentine:calculator';
@@ -535,8 +610,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-clock */
     case CalendarClock = 'withicons-valentine:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-cog */
+    case CalendarCog = 'withicons-valentine:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-dates */
+    case CalendarDates = 'withicons-valentine:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-days */
     case CalendarDays = 'withicons-valentine:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-fold */
+    case CalendarFold = 'withicons-valentine:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:calendar-heart */
     case CalendarHeart = 'withicons-valentine:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:camera-off */
     case CameraOff = 'withicons-valentine:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:camera-plus */
+    case CameraPlus = 'withicons-valentine:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:candy */
     case Candy = 'withicons-valentine:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:car-front */
     case CarFront = 'withicons-valentine:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:caravan */
+    case Caravan = 'withicons-valentine:caravan';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:carrot */
     case Carrot = 'withicons-valentine:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cash-register */
     case CashRegister = 'withicons-valentine:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cassette-tape */
+    case CassetteTape = 'withicons-valentine:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cast */
     case Cast = 'withicons-valentine:cast';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:castle */
+    case Castle = 'withicons-valentine:castle';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cat */
     case Cat = 'withicons-valentine:cat';
@@ -634,6 +730,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-valentine:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-bubble */
+    case ChartBubble = 'withicons-valentine:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-candlestick */
     case ChartCandlestick = 'withicons-valentine:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-gantt */
     case ChartGantt = 'withicons-valentine:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-histogram */
+    case ChartHistogram = 'withicons-valentine:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-line */
     case ChartLine = 'withicons-valentine:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-pie */
     case ChartPie = 'withicons-valentine:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-radar */
+    case ChartRadar = 'withicons-valentine:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-scatter */
     case ChartScatter = 'withicons-valentine:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-spline */
     case ChartSpline = 'withicons-valentine:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-treemap */
+    case ChartTreemap = 'withicons-valentine:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chart-waterfall */
+    case ChartWaterfall = 'withicons-valentine:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:check */
     case Check = 'withicons-valentine:check';
@@ -717,6 +828,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chevrons-up-down */
     case ChevronsUpDown = 'withicons-valentine:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chili */
+    case Chili = 'withicons-valentine:chili';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:chinese-knot */
     case ChineseKnot = 'withicons-valentine:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:clock-check */
     case ClockCheck = 'withicons-valentine:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:clock-plus */
+    case ClockPlus = 'withicons-valentine:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:close */
     case Close = 'withicons-valentine:close';
 
@@ -853,8 +970,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cloud-lightning */
     case CloudLightning = 'withicons-valentine:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cloud-lock */
+    case CloudLock = 'withicons-valentine:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cloud-moon */
     case CloudMoon = 'withicons-valentine:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-valentine:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cloud-off */
     case CloudOff = 'withicons-valentine:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:contact */
     case Contact = 'withicons-valentine:contact';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:contact-round */
+    case ContactRound = 'withicons-valentine:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:contactless */
     case Contactless = 'withicons-valentine:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:copy-check */
     case CopyCheck = 'withicons-valentine:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:copy-plus */
+    case CopyPlus = 'withicons-valentine:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:corner-down-left */
     case CornerDownLeft = 'withicons-valentine:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:corner-up-right */
     case CornerUpRight = 'withicons-valentine:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cow */
+    case Cow = 'withicons-valentine:cow';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:cpu */
     case Cpu = 'withicons-valentine:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:crown */
     case Crown = 'withicons-valentine:crown';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:crutch */
+    case Crutch = 'withicons-valentine:crutch';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:crystal-ball */
     case CrystalBall = 'withicons-valentine:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:dollar-sign */
     case DollarSign = 'withicons-valentine:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:dolphin */
+    case Dolphin = 'withicons-valentine:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:donut */
     case Donut = 'withicons-valentine:donut';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:door-closed */
     case DoorClosed = 'withicons-valentine:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:door-lock */
+    case DoorLock = 'withicons-valentine:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:door-open */
     case DoorOpen = 'withicons-valentine:door-open';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:download */
     case Download = 'withicons-valentine:download';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:drafting-compass */
+    case DraftingCompass = 'withicons-valentine:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:drag-handle */
     case DragHandle = 'withicons-valentine:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:droplet */
     case Droplet = 'withicons-valentine:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:droplet-off */
+    case DropletOff = 'withicons-valentine:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:droplets */
     case Droplets = 'withicons-valentine:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:egg */
     case Egg = 'withicons-valentine:egg';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:egg-fried */
+    case EggFried = 'withicons-valentine:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:elephant */
+    case Elephant = 'withicons-valentine:elephant';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:eraser */
     case Eraser = 'withicons-valentine:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:fence */
     case Fence = 'withicons-valentine:fence';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ferris-wheel */
+    case FerrisWheel = 'withicons-valentine:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file */
     case File = 'withicons-valentine:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-audio */
     case FileAudio = 'withicons-valentine:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-badge */
+    case FileBadge = 'withicons-valentine:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-box */
+    case FileBox = 'withicons-valentine:file-box';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-chart */
     case FileChart = 'withicons-valentine:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-down */
     case FileDown = 'withicons-valentine:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-heart */
+    case FileHeart = 'withicons-valentine:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-image */
     case FileImage = 'withicons-valentine:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-json */
     case FileJson = 'withicons-valentine:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-key */
+    case FileKey = 'withicons-valentine:file-key';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-lock */
     case FileLock = 'withicons-valentine:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-question */
     case FileQuestion = 'withicons-valentine:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-scan */
+    case FileScan = 'withicons-valentine:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-search */
     case FileSearch = 'withicons-valentine:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-signature */
+    case FileSignature = 'withicons-valentine:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-spreadsheet */
     case FileSpreadsheet = 'withicons-valentine:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-symlink */
+    case FileSymlink = 'withicons-valentine:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-terminal */
+    case FileTerminal = 'withicons-valentine:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-text */
     case FileText = 'withicons-valentine:file-text';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-up */
     case FileUp = 'withicons-valentine:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-user */
+    case FileUser = 'withicons-valentine:file-user';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:file-video */
     case FileVideo = 'withicons-valentine:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:fingerprint */
     case Fingerprint = 'withicons-valentine:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:fire-extinguisher */
+    case FireExtinguisher = 'withicons-valentine:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:firecracker */
     case Firecracker = 'withicons-valentine:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:fish */
     case Fish = 'withicons-valentine:fish';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:fishing-rod */
+    case FishingRod = 'withicons-valentine:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flag */
     case Flag = 'withicons-valentine:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flask-conical */
     case FlaskConical = 'withicons-valentine:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flask-round */
+    case FlaskRound = 'withicons-valentine:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flip-horizontal */
     case FlipHorizontal = 'withicons-valentine:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flower */
     case Flower = 'withicons-valentine:flower';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:flower-2 */
+    case Flower_2 = 'withicons-valentine:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder */
     case Folder = 'withicons-valentine:folder';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-archive */
+    case FolderArchive = 'withicons-valentine:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-check */
     case FolderCheck = 'withicons-valentine:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-closed */
+    case FolderClosed = 'withicons-valentine:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-code */
+    case FolderCode = 'withicons-valentine:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-cog */
+    case FolderCog = 'withicons-valentine:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-down */
     case FolderDown = 'withicons-valentine:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-git */
+    case FolderGit = 'withicons-valentine:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-heart */
+    case FolderHeart = 'withicons-valentine:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-input */
+    case FolderInput = 'withicons-valentine:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-kanban */
+    case FolderKanban = 'withicons-valentine:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-key */
+    case FolderKey = 'withicons-valentine:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-lock */
     case FolderLock = 'withicons-valentine:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-open */
     case FolderOpen = 'withicons-valentine:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-output */
+    case FolderOutput = 'withicons-valentine:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-pen */
+    case FolderPen = 'withicons-valentine:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-plus */
     case FolderPlus = 'withicons-valentine:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-search */
     case FolderSearch = 'withicons-valentine:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-sync */
+    case FolderSync = 'withicons-valentine:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:folder-tree */
     case FolderTree = 'withicons-valentine:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:footprints */
     case Footprints = 'withicons-valentine:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:forklift */
+    case Forklift = 'withicons-valentine:forklift';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:forward */
     case Forward = 'withicons-valentine:forward';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:french-fries */
+    case FrenchFries = 'withicons-valentine:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:frown */
     case Frown = 'withicons-valentine:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:git-branch-plus */
     case GitBranchPlus = 'withicons-valentine:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:git-cherry-pick */
+    case GitCherryPick = 'withicons-valentine:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:git-commit */
     case GitCommit = 'withicons-valentine:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:grid-2x2 */
     case Grid_2x2 = 'withicons-valentine:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:grid-3x3 */
+    case Grid_3x3 = 'withicons-valentine:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:grip-horizontal */
     case GripHorizontal = 'withicons-valentine:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:gulal */
     case Gulal = 'withicons-valentine:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ham */
+    case Ham = 'withicons-valentine:ham';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hammer */
     case Hammer = 'withicons-valentine:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-coins */
     case HandCoins = 'withicons-valentine:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-grab */
+    case HandGrab = 'withicons-valentine:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-heart */
     case HandHeart = 'withicons-valentine:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-helping */
+    case HandHelping = 'withicons-valentine:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-metal */
+    case HandMetal = 'withicons-valentine:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hand-sanitizer */
+    case HandSanitizer = 'withicons-valentine:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:handshake */
     case Handshake = 'withicons-valentine:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:heading-3 */
     case Heading_3 = 'withicons-valentine:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:heading-4 */
+    case Heading_4 = 'withicons-valentine:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:headphones */
     case Headphones = 'withicons-valentine:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:history */
     case History = 'withicons-valentine:history';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hockey */
+    case Hockey = 'withicons-valentine:hockey';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:holi-splash */
     case HoliSplash = 'withicons-valentine:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hospital */
     case Hospital = 'withicons-valentine:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hospital-bed */
+    case HospitalBed = 'withicons-valentine:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hot-cocoa */
     case HotCocoa = 'withicons-valentine:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hot-dog */
+    case HotDog = 'withicons-valentine:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:hotel */
     case Hotel = 'withicons-valentine:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ice-cream */
     case IceCream = 'withicons-valentine:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-valentine:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:id-card */
     case IdCard = 'withicons-valentine:id-card';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image */
     case Image = 'withicons-valentine:image';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-down */
+    case ImageDown = 'withicons-valentine:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-minus */
+    case ImageMinus = 'withicons-valentine:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-off */
     case ImageOff = 'withicons-valentine:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-play */
+    case ImagePlay = 'withicons-valentine:image-play';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-plus */
     case ImagePlus = 'withicons-valentine:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-sparkles */
     case ImageSparkles = 'withicons-valentine:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:image-up */
+    case ImageUp = 'withicons-valentine:image-up';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:images */
     case Images = 'withicons-valentine:images';
@@ -1537,6 +1822,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:info-circle */
     case InfoCircle = 'withicons-valentine:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:iron */
+    case Iron = 'withicons-valentine:iron';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:italic */
     case Italic = 'withicons-valentine:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:kanban */
     case Kanban = 'withicons-valentine:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:kayak */
+    case Kayak = 'withicons-valentine:kayak';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:key */
     case Key = 'withicons-valentine:key';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:key-round */
     case KeyRound = 'withicons-valentine:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:key-square */
+    case KeySquare = 'withicons-valentine:key-square';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:keyboard */
     case Keyboard = 'withicons-valentine:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:keyboard-off */
+    case KeyboardOff = 'withicons-valentine:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:kite */
     case Kite = 'withicons-valentine:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:laddoo */
     case Laddoo = 'withicons-valentine:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ladybug */
+    case Ladybug = 'withicons-valentine:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lamp */
     case Lamp = 'withicons-valentine:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lamp-ceiling */
+    case LampCeiling = 'withicons-valentine:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lamp-desk */
     case LampDesk = 'withicons-valentine:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lamp-floor */
+    case LampFloor = 'withicons-valentine:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:landmark */
     case Landmark = 'withicons-valentine:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:layout-list */
     case LayoutList = 'withicons-valentine:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-valentine:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:layout-template */
     case LayoutTemplate = 'withicons-valentine:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:leaf */
     case Leaf = 'withicons-valentine:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:leafy-green */
+    case LeafyGreen = 'withicons-valentine:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:library */
     case Library = 'withicons-valentine:library';
@@ -1623,6 +1935,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lightbulb-off */
     case LightbulbOff = 'withicons-valentine:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lighthouse */
+    case Lighthouse = 'withicons-valentine:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:link */
     case Link = 'withicons-valentine:link';
@@ -1639,6 +1954,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-checks */
     case ListChecks = 'withicons-valentine:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-collapse */
+    case ListCollapse = 'withicons-valentine:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-filter */
     case ListFilter = 'withicons-valentine:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-plus */
     case ListPlus = 'withicons-valentine:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-start */
+    case ListStart = 'withicons-valentine:list-start';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-todo */
     case ListTodo = 'withicons-valentine:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-tree */
     case ListTree = 'withicons-valentine:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-video */
+    case ListVideo = 'withicons-valentine:list-video';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:list-x */
     case ListX = 'withicons-valentine:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:loader-circle */
     case LoaderCircle = 'withicons-valentine:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-valentine:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:locate-fixed */
     case LocateFixed = 'withicons-valentine:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lunar-drum */
     case LunarDrum = 'withicons-valentine:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:lungs */
+    case Lungs = 'withicons-valentine:lungs';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:magnet */
     case Magnet = 'withicons-valentine:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:map-pin-check */
     case MapPinCheck = 'withicons-valentine:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:map-pin-house */
+    case MapPinHouse = 'withicons-valentine:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:map-pin-off */
     case MapPinOff = 'withicons-valentine:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:map-pin-plus */
     case MapPinPlus = 'withicons-valentine:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:map-pinned */
+    case MapPinned = 'withicons-valentine:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:marigold */
     case Marigold = 'withicons-valentine:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:megaphone */
     case Megaphone = 'withicons-valentine:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:megaphone-off */
+    case MegaphoneOff = 'withicons-valentine:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:meh */
     case Meh = 'withicons-valentine:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-more */
     case MessageCircleMore = 'withicons-valentine:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-off */
+    case MessageCircleOff = 'withicons-valentine:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-plus */
     case MessageCirclePlus = 'withicons-valentine:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-question */
     case MessageCircleQuestion = 'withicons-valentine:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-reply */
+    case MessageCircleReply = 'withicons-valentine:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-warning */
+    case MessageCircleWarning = 'withicons-valentine:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-circle-x */
+    case MessageCircleX = 'withicons-valentine:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square */
     case MessageSquare = 'withicons-valentine:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-dot */
     case MessageSquareDot = 'withicons-valentine:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-heart */
+    case MessageSquareHeart = 'withicons-valentine:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-more */
+    case MessageSquareMore = 'withicons-valentine:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-plus */
     case MessageSquarePlus = 'withicons-valentine:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-quote */
+    case MessageSquareQuote = 'withicons-valentine:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:message-square-text */
     case MessageSquareText = 'withicons-valentine:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:messages */
     case Messages = 'withicons-valentine:messages';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:messages-square */
+    case MessagesSquare = 'withicons-valentine:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:mic-2 */
+    case Mic_2 = 'withicons-valentine:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:mic-vocal */
     case MicVocal = 'withicons-valentine:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor */
     case Monitor = 'withicons-valentine:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor-check */
+    case MonitorCheck = 'withicons-valentine:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor-off */
     case MonitorOff = 'withicons-valentine:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor-play */
+    case MonitorPlay = 'withicons-valentine:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor-smartphone */
     case MonitorSmartphone = 'withicons-valentine:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:monitor-speaker */
+    case MonitorSpeaker = 'withicons-valentine:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:moon */
     case Moon = 'withicons-valentine:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:move */
     case Move = 'withicons-valentine:move';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:move-diagonal */
+    case MoveDiagonal = 'withicons-valentine:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:mushroom */
     case Mushroom = 'withicons-valentine:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:music-note */
     case MusicNote = 'withicons-valentine:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:music-off */
+    case MusicOff = 'withicons-valentine:music-off';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:navigation */
     case Navigation = 'withicons-valentine:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:octagon-x */
     case OctagonX = 'withicons-valentine:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:octopus */
+    case Octopus = 'withicons-valentine:octopus';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:oven */
     case Oven = 'withicons-valentine:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:package-plus */
     case PackagePlus = 'withicons-valentine:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:package-search */
+    case PackageSearch = 'withicons-valentine:package-search';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:package-x */
     case PackageX = 'withicons-valentine:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:panel-bottom */
     case PanelBottom = 'withicons-valentine:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:panel-left */
+    case PanelLeft = 'withicons-valentine:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:panel-left-close */
     case PanelLeftClose = 'withicons-valentine:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:paw-print */
     case PawPrint = 'withicons-valentine:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:peach */
+    case Peach = 'withicons-valentine:peach';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:peacock-feather */
     case PeacockFeather = 'withicons-valentine:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pear */
+    case Pear = 'withicons-valentine:pear';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pen-line */
     case PenLine = 'withicons-valentine:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pencil */
     case Pencil = 'withicons-valentine:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pencil-off */
+    case PencilOff = 'withicons-valentine:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pencil-ruler */
     case PencilRuler = 'withicons-valentine:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:percent */
     case Percent = 'withicons-valentine:percent';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:person-cycling */
+    case PersonCycling = 'withicons-valentine:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:person-dancing */
+    case PersonDancing = 'withicons-valentine:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:person-running */
     case PersonRunning = 'withicons-valentine:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:person-swimming */
     case PersonSwimming = 'withicons-valentine:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:person-walking */
+    case PersonWalking = 'withicons-valentine:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:phone */
     case Phone = 'withicons-valentine:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:phone-outgoing */
     case PhoneOutgoing = 'withicons-valentine:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:phone-plus */
+    case PhonePlus = 'withicons-valentine:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:piano */
     case Piano = 'withicons-valentine:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pin-off */
     case PinOff = 'withicons-valentine:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pinata */
+    case Pinata = 'withicons-valentine:pinata';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pipette */
     case Pipette = 'withicons-valentine:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:plum-blossom */
     case PlumBlossom = 'withicons-valentine:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:plumbob */
+    case Plumbob = 'withicons-valentine:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:plus */
     case Plus = 'withicons-valentine:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:popcorn */
     case Popcorn = 'withicons-valentine:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:postcard */
+    case Postcard = 'withicons-valentine:postcard';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:potted-plant */
     case PottedPlant = 'withicons-valentine:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:presentation */
     case Presentation = 'withicons-valentine:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:pretzel */
+    case Pretzel = 'withicons-valentine:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:printer */
     case Printer = 'withicons-valentine:printer';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:printer-check */
+    case PrinterCheck = 'withicons-valentine:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:projector */
     case Projector = 'withicons-valentine:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rangoli-pattern */
     case RangoliPattern = 'withicons-valentine:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rat */
+    case Rat = 'withicons-valentine:rat';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:receipt */
     case Receipt = 'withicons-valentine:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:redo */
     case Redo = 'withicons-valentine:redo';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:redo-2 */
+    case Redo_2 = 'withicons-valentine:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:refresh */
     case Refresh = 'withicons-valentine:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rocket */
     case Rocket = 'withicons-valentine:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:roller-coaster */
+    case RollerCoaster = 'withicons-valentine:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rolling-pin */
     case RollingPin = 'withicons-valentine:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rose-bouquet */
     case RoseBouquet = 'withicons-valentine:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rotate-3d */
+    case Rotate_3d = 'withicons-valentine:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rotate-ccw */
     case RotateCcw = 'withicons-valentine:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rss */
     case Rss = 'withicons-valentine:rss';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:rugby */
+    case Rugby = 'withicons-valentine:rugby';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ruler */
     case Ruler = 'withicons-valentine:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:scan-face */
     case ScanFace = 'withicons-valentine:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:scan-line */
+    case ScanLine = 'withicons-valentine:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:scan-qr-code */
+    case ScanQrCode = 'withicons-valentine:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:scan-search */
     case ScanSearch = 'withicons-valentine:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:screen-share */
     case ScreenShare = 'withicons-valentine:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:screen-share-off */
+    case ScreenShareOff = 'withicons-valentine:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:screwdriver */
     case Screwdriver = 'withicons-valentine:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:send-horizontal */
     case SendHorizontal = 'withicons-valentine:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:send-to-back */
+    case SendToBack = 'withicons-valentine:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:server */
     case Server = 'withicons-valentine:server';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:server-cog */
     case ServerCog = 'withicons-valentine:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:server-crash */
+    case ServerCrash = 'withicons-valentine:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:server-off */
     case ServerOff = 'withicons-valentine:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shield-alert */
     case ShieldAlert = 'withicons-valentine:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shield-ban */
+    case ShieldBan = 'withicons-valentine:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shield-check */
     case ShieldCheck = 'withicons-valentine:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-valentine:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shield-half */
     case ShieldHalf = 'withicons-valentine:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shirt */
     case Shirt = 'withicons-valentine:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shoe */
+    case Shoe = 'withicons-valentine:shoe';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shopping-bag */
     case ShoppingBag = 'withicons-valentine:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-valentine:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shopping-cart-x */
+    case ShoppingCartX = 'withicons-valentine:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shovel */
     case Shovel = 'withicons-valentine:shovel';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shower-head */
     case ShowerHead = 'withicons-valentine:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shrimp */
+    case Shrimp = 'withicons-valentine:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:shuffle */
     case Shuffle = 'withicons-valentine:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:signal */
     case Signal = 'withicons-valentine:signal';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:signal-high */
+    case SignalHigh = 'withicons-valentine:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:signal-zero */
+    case SignalZero = 'withicons-valentine:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:signature */
     case Signature = 'withicons-valentine:signature';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:signpost */
     case Signpost = 'withicons-valentine:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sim-card */
+    case SimCard = 'withicons-valentine:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:siren */
     case Siren = 'withicons-valentine:siren';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:skateboard */
+    case Skateboard = 'withicons-valentine:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:skip-back */
     case SkipBack = 'withicons-valentine:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sliders */
     case Sliders = 'withicons-valentine:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-valentine:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:smartphone */
     case Smartphone = 'withicons-valentine:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:smartphone-charging */
     case SmartphoneCharging = 'withicons-valentine:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:smartphone-lock */
+    case SmartphoneLock = 'withicons-valentine:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:smartphone-message */
     case SmartphoneMessage = 'withicons-valentine:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:smile-plus */
     case SmilePlus = 'withicons-valentine:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:snail */
+    case Snail = 'withicons-valentine:snail';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:snake */
+    case Snake = 'withicons-valentine:snake';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:snow-globe */
     case SnowGlobe = 'withicons-valentine:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:snowboard */
+    case Snowboard = 'withicons-valentine:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:snowflake */
     case Snowflake = 'withicons-valentine:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:split */
     case Split = 'withicons-valentine:split';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:spray-can */
+    case SprayCan = 'withicons-valentine:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sprout */
     case Sprout = 'withicons-valentine:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-minus */
     case SquareMinus = 'withicons-valentine:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-play */
+    case SquarePlay = 'withicons-valentine:square-play';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-plus */
     case SquarePlus = 'withicons-valentine:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-valentine:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-terminal */
     case SquareTerminal = 'withicons-valentine:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:square-x */
     case SquareX = 'withicons-valentine:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:squirrel */
+    case Squirrel = 'withicons-valentine:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:stamp */
     case Stamp = 'withicons-valentine:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sun-moon */
     case SunMoon = 'withicons-valentine:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sun-snow */
+    case SunSnow = 'withicons-valentine:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:sunrise */
     case Sunrise = 'withicons-valentine:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:superscript */
     case Superscript = 'withicons-valentine:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:surfboard */
+    case Surfboard = 'withicons-valentine:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:surprised */
     case Surprised = 'withicons-valentine:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tablet */
     case Tablet = 'withicons-valentine:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tablet-smartphone */
+    case TabletSmartphone = 'withicons-valentine:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:taco */
+    case Taco = 'withicons-valentine:taco';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tag */
     case Tag = 'withicons-valentine:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:text-cursor-input */
     case TextCursorInput = 'withicons-valentine:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:text-quote */
+    case TextQuote = 'withicons-valentine:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:text-search */
     case TextSearch = 'withicons-valentine:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ticket */
     case Ticket = 'withicons-valentine:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ticket-check */
+    case TicketCheck = 'withicons-valentine:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ticket-percent */
     case TicketPercent = 'withicons-valentine:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tickets-plane */
+    case TicketsPlane = 'withicons-valentine:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:timer */
     case Timer = 'withicons-valentine:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:timer-reset */
     case TimerReset = 'withicons-valentine:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:toaster */
+    case Toaster = 'withicons-valentine:toaster';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:toggle */
     case Toggle = 'withicons-valentine:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:toggle-right */
+    case ToggleRight = 'withicons-valentine:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:toilet */
     case Toilet = 'withicons-valentine:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tornado */
     case Tornado = 'withicons-valentine:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tractor */
+    case Tractor = 'withicons-valentine:tractor';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:traffic-cone */
     case TrafficCone = 'withicons-valentine:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:train */
     case Train = 'withicons-valentine:train';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tram-front */
+    case TramFront = 'withicons-valentine:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trash */
     case Trash = 'withicons-valentine:trash';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trash-2 */
     case Trash_2 = 'withicons-valentine:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trash-x */
+    case TrashX = 'withicons-valentine:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tree-deciduous */
     case TreeDeciduous = 'withicons-valentine:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trending-up */
     case TrendingUp = 'withicons-valentine:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trending-up-down */
+    case TrendingUpDown = 'withicons-valentine:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:triangle */
     case Triangle = 'withicons-valentine:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:truck */
     case Truck = 'withicons-valentine:truck';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:trumpet */
+    case Trumpet = 'withicons-valentine:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:turtle */
     case Turtle = 'withicons-valentine:turtle';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tv */
     case Tv = 'withicons-valentine:tv';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:tv-minimal */
+    case TvMinimal = 'withicons-valentine:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:type */
     case Type = 'withicons-valentine:type';
@@ -2800,11 +3355,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:umbrella */
     case Umbrella = 'withicons-valentine:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:umbrella-off */
+    case UmbrellaOff = 'withicons-valentine:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:underline */
     case Underline = 'withicons-valentine:underline';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:undo */
     case Undo = 'withicons-valentine:undo';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:undo-2 */
+    case Undo_2 = 'withicons-valentine:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:ungroup */
     case Ungroup = 'withicons-valentine:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-heart */
     case UserHeart = 'withicons-valentine:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-key */
+    case UserKey = 'withicons-valentine:user-key';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-lock */
     case UserLock = 'withicons-valentine:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-round */
     case UserRound = 'withicons-valentine:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-round-check */
+    case UserRoundCheck = 'withicons-valentine:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-round-plus */
+    case UserRoundPlus = 'withicons-valentine:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:user-search */
     case UserSearch = 'withicons-valentine:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:users-round */
     case UsersRound = 'withicons-valentine:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:users-x */
+    case UsersX = 'withicons-valentine:users-x';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:utensils */
     case Utensils = 'withicons-valentine:utensils';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:utensils-crossed */
     case UtensilsCrossed = 'withicons-valentine:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:vacuum */
+    case Vacuum = 'withicons-valentine:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:variable */
     case Variable = 'withicons-valentine:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:video-plus */
     case VideoPlus = 'withicons-valentine:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:violin */
+    case Violin = 'withicons-valentine:violin';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:virus */
     case Virus = 'withicons-valentine:virus';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:voicemail */
     case Voicemail = 'withicons-valentine:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:volcano */
+    case Volcano = 'withicons-valentine:volcano';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:volleyball */
     case Volleyball = 'withicons-valentine:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:vr-headset */
     case VrHeadset = 'withicons-valentine:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:walkie-talkie */
+    case WalkieTalkie = 'withicons-valentine:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wallet */
     case Wallet = 'withicons-valentine:wallet';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wallet-cards */
     case WalletCards = 'withicons-valentine:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wallet-minimal */
+    case WalletMinimal = 'withicons-valentine:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wand */
     case Wand = 'withicons-valentine:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:water-balloon */
     case WaterBalloon = 'withicons-valentine:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:watermelon */
+    case Watermelon = 'withicons-valentine:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:waves */
     case Waves = 'withicons-valentine:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsValentine: string
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:weight */
     case Weight = 'withicons-valentine:weight';
 
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:whale */
+    case Whale = 'withicons-valentine:whale';
+
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wheat */
     case Wheat = 'withicons-valentine:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:whistle */
+    case Whistle = 'withicons-valentine:whistle';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:wifi */
     case Wifi = 'withicons-valentine:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsValentine: string
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:workflow */
     case Workflow = 'withicons-valentine:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:worm */
+    case Worm = 'withicons-valentine:worm';
 
     /** @see https://icones.js.org/collection/withicons-valentine?icon=withicons-valentine:worried */
     case Worried = 'withicons-valentine:worried';
